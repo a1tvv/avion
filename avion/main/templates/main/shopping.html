@@ -1,0 +1,172 @@
+{% block header%}
+
+<link rel="stylesheet" href="static/css/shopping.css">
+{% block title %} <title>Shopping</title> {% endblock title %}
+
+
+<header>
+    <div class="container">
+
+        <div class="header-top">
+            <div class="search-block">
+                <img src="static/img/Search.png" alt="Search">
+            </div>
+
+            <h1 class="logo">Avion</h1>
+
+            <div class="cart-avatar-block">
+                <img src="static/img/Shopping.png" alt="Cart">
+                <img src="static/img/User.png" alt="User">
+            </div>
+        </div>
+
+        <hr> <nav class="header-nav">
+            <a href="{% url "index"%}">Main</a>
+            <a href="{% url "about" %}">About</a>
+            <a href="{% url "shopping" %}">Shopping</a>
+        </nav>
+    </div>
+
+</header>
+
+{% endblock %}
+
+
+{% block main %}
+
+<main>
+    
+        <div class="container">
+
+        <h1>Your shopping cart</h1>
+
+        {% comment %} ------------------------- {% endcomment %}
+
+        <div class="row-1">
+
+            <span class="product-label">Product</span>
+            <div class="cart-details-labels">
+                <span>Quantity</span>
+                <span>Total</span>
+            </div>
+
+        </div>
+
+        <hr>
+
+        {% comment %} ------------------------ {% endcomment %}
+
+        <div class="row-2">
+            <img src="static/img/vase1.png" alt="Vase">
+
+            <div class="row-2-desc">
+                <h3>Graystone vase</h3>
+                <p>A timeless ceramic vase with a tri color grey glaze.</p>
+                <h4>£85</h4> 
+            </div>
+
+            <div class="row-2-details">
+                <h3>1</h3>
+                <h3>£85</h3>
+            </div>
+        </div>
+
+        {% comment %} --------------------------- {% endcomment %}
+
+        <div class="row-3">
+
+            <img src="static/img/vase2.png" alt="">
+
+                <div class="row-3-desc">
+                    <h3>Basic white vase</h3>
+                    <p>Beautiful and simple this is
+                    one for the classics.</p>
+                <h4>125</h4>
+
+                </div>
+            
+                <div class="row-3-details">
+                    <h3>1</h3>
+                    <h3>£125</h3>
+                </div>
+        </div>
+
+        <hr>
+
+        <div class="cart-footer">
+            <div class="total-price">
+                <h4>Subtotal <span>£210</span></h4>
+                <p>Taxes and shipping are calculated at checkout</p>
+                <a href="">Go to checkout</a>
+            </div>
+        </div>
+
+    
+
+    </div>
+
+</main>
+
+{% endblock main %}
+
+
+{% block footer %}
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-left">
+            <div class="footer-first">
+                <a href="">Menu</a>
+                <a href="">New arrivals </a>
+                <a href="">Best sellers </a>
+                <a href="">Recently viewed </a>
+                <a href="">Popular this week </a>
+                <a href="">All products </a>
+            </div>
+
+            <div class="footer-second">
+                <a href="">Categories </a>
+                <a href="">Crockery </a>
+                <a href="">Furniture </a>
+                <a href="">Homeware </a>
+                <a href="">Plant pots </a>
+                <a href="">Chairs </a>
+                <a href="">Crockery </a>
+            </div>
+
+            <div class="footer-third">
+                <a href="">Our company </a>
+                <a href="">About us </a>
+                <a href="">Vacancies </a>
+                <a href="">Contact us </a>
+                <a href="">Privacy </a>
+                <a href="">Returns policy </a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-right">
+            
+            <h2 class="footer-title">Join our mailing list</h2>
+        
+            <form class="footer-form">
+                <input 
+                    type="email" 
+                    class="footer-input" 
+                    placeholder="your@email.com" 
+                    required
+                >
+                <button type="submit" class="footer-btn">Sign up</button>
+            </form>
+
+        </div>
+
+        
+    </div>
+
+</footer>
+
+{% endblock footer %}

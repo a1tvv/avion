@@ -1,0 +1,44 @@
+{% block title %}
+<title>About Us</title>
+{% endblock title %}
+
+<link rel="stylesheet" href="static/css/about.css">
+
+{% block header %}
+
+<header>
+
+    <div class="about-list">
+
+        <img src="static/img/Delivery.png" alt="">
+        <h1>Free delivery on all orders 
+        over £50 with code easter checkout</h1>
+
+    </div>
+
+    <div class="container">
+
+        <div class="about-nav">
+
+            <h1>Avion</h1>
+
+        <hr> <nav class="header-nav">
+            <a href="{% url "index"%}">Main</a>
+            <a href="{% url "about" %}">About</a>
+            <a href="{% url "shopping" %}">Shopping</a>
+        </nav>
+
+
+            <div class="about-img">
+                <img src="static/img/Search.png" alt="">
+                <img src="static/img/Shopping.png" alt="">
+                <img src="static/img/User.png" alt="">
+            </div>
+
+    </div>
+
+    </div>
+    
+</header>
+
+{% endblock header %}

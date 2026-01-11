@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9f9;
+    font-weight: 400;
+    font-style: Regular;
+}
+
+.container {
+    max-width: 1280px;
+    margin-left: 80px;
+}
+
+
+header h1{
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    text-align: center;
+}
+
+.header-search{
+    margin-top: 26px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 20px 0;
+}
+
+/* Группируем корзину и аватар вместе */
+.cart-avatar-block {
+    display: flex;
+    gap: 16px; 
+}
+
+/* Линия */
+hr {
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.header-nav{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    gap: 44px;
+}
+
+.header-nav a{
+    text-decoration: none;
+    font-family: inder;
+    font-size: 16px;
+    letter-spacing: 0%;
+    color: #726E8D;
+
+    transition: all 0.5s ease;
+}
+
+.header-nav a:hover{
+    color: #494565;
+    transform: scale(1.03);
+}
+
+/* ---------------------------------------------------- */
+
+main{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.main-background{
+    background-color: #2A254B;
+    display: flex;
+    justify-content: space-between; /* Расталкивает лево и право */
+    align-items: stretch;           /* Растягивает контент по высоте */
+    overflow: hidden;
+}
+
+.main-left{
+    margin-left: 60px;
+}
+
+.main-title{
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 140%;
+    color: #f9f9f9;
+    margin-top: 60px;
+    margin-bottom: 42px;
+    max-width: 514px;
+}
+
+.main-btn{
+    display: inline-block;
+    background-color: #494565;
+    color: #f9f9f9;
+    text-decoration: none;
+    padding: 16px 32px;
+    transition: all 0.5s ease;
+}
+
+.main-btn:hover{
+    border-radius: 6px;
+    transform: scale(1.06);
+}
+
+.main-desc{
+    color: #f9f9f9;
+    max-width: 602px;
+    margin-top: 196px;
+    font-size: 18px;
+}
+
+.main-right{
+    position: relative;
+    float: right;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---------------------------------------------------- */
+
+footer {
+    background-color: #2A254B;
+    padding: 80px 0; 
+}
+
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.footer-left {
+    display: flex;
+    gap: 100px; 
+    flex: 2;
+}
+
+.footer-first, .footer-second, .footer-third {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-left a {
+    color: #f9f9f9;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.9;
+
+    transition: all 0.3s ease;
+}
+
+.footer-left a:hover{
+    transform: scale(1.03);
+}
+
+/* Правая часть с формой */
+.footer-right {
+    flex: 1; 
+    max-width: 600px;
+}
+
+.footer-title {
+    color: #fff;
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+
+.footer-form {
+    display: flex;
+    transition: all 0.3s ease;
+}
+
+.footer-form:hover{
+    background-color: #342f55;
+}
+
+.footer-input {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    padding: 16px;
+    outline: none;
+}
+
+.footer-btn {
+    background: #fff;
+    color: #2A254B;
+    border: none;
+    padding: 16px 32px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.footer-btn:hover{
+    background-color: #d1d1d1;
+}
+
+/* ---------------------------------------------------------- */
