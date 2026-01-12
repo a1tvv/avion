@@ -4,85 +4,89 @@
     box-sizing: border-box;
 }
 
-.container{
-    width: 1280px;
-    margin-left: 80px;
-}
-
-.about-list {
-    background-color: #2A254B;
-    height: 41px;
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px 0;
-    gap: 8px;
-    position: relative;
-}
-
-.about-list h1 {
-    font-size: 14px;
-    font-weight: 400;
-}
-
-.about-list img {
-    width: 16px;
-    height: 16px;
-}
-
-.about-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 28px;
-    background-color: #fff;
-    border-bottom: 1px solid #f0f0f0;
-}
-
-.about-nav h1 {
-    font-size: 24px;
-    color: #22202E;
-    font-weight: 400;
-}
-
-nav {
-    display: flex;
-    gap: 30px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #726E8D;
-    font-size: 16px;
-    transition: all 0.3s ease-in-out;
-}
-
-nav a:hover {
-    transform: scale(1.05);
+body {
+    background-color: #f9f9f9;
+    font-family: sans-serif; /* Добавил для читаемости */
     color: #2A254B;
 }
 
+.container {
+    max-width: 1280px;
+    width: 90%;
+    margin: 0 auto;
+}
 
+/* --- СЕКЦИЯ ABOUT (из вашего скриншота) --- */
 
+.about-desc{
+    text-align: center;
+}
 
-.about-img {
+.about-content {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap; /* Чтобы на мобилках текст и фото стекались в колонку */
     align-items: center;
+    background-color: #fff;
+    margin-top: 60px;
 }
 
-.about-img img {
-    width: 20px;
-    height: 20px;
-    cursor: pointer;
+.about-left {
+    flex: 1;
+    min-width: 300px; /* Чтобы текст не сжимался слишком сильно */
+    line-height: 140%;
+    padding: 72px 80px;
 }
 
-.about-list::after {
-    content: '✕';
-    position: absolute;
-    right: 20px;
-    font-size: 14px;
-    cursor: pointer;
-    opacity: 0.8;
+.about-1{
+    font-size: 32px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    color: #2A254B;
+}
+
+.about-2{
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.about-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #f9f9f9;
+    background-color: #2A254B;
+    padding: 16px 32px;
+    transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: #494565;
+    transform: scale(1.02);
+}
+
+/* --- СЕТКА ТОВАРОВ (3 В РЯД) --- */
+.main-img-block {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; /* Отступы между товарами */
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.main-a {
+    text-decoration: none;
+    color: #494565;
+    display: block; /* Ссылка как блок */
+}
+
+.main-img-block img {
+    width: 100%; /* Картинка теперь подстраивается под колонку */
+    height: 375px; /* Ваша фиксированная высота */
+    object-fit: cover; /* Чтобы картинка не искажалась при сжатии */
+    display: block;
+}
+
+.main-img-block h4 {
+    padding-top: 24px;
+    font-size: 20px;
+    font-weight: 400;
 }

@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}<title>Каталог</title>{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/catalog.css' %}">
+{% endblock %}
+
+{% block main %}
+<main>
+    <div class="hero-section">
+        <img src="{% static 'img/about-bg.png' %}" alt="Background" class="full-width-img">
+    </div>
+
+    <div class="main-nav">
+        <div class="container">
+            <div class="about-nav">
+                <div class="filter-group">
+                    <a href="">Category</a>
+                    <a href="">Product type</a>
+                    <a href="">Price</a>
+                    <a href="">Brand</a>
+                </div>
+                <div class="sort-group">
+                    <span>Sorting by:</span>
+                    <a href="">Date added</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="main-img-block">
+            <div class="main-row">
+
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-1.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-2.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-3.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+
+            </div>
+
+            <div class="main-row">
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-4.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-5.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-6.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+            </div>
+
+            <div class="main-row">
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-7.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-8.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="{% static 'img/Photo-9.png' %}" alt="">
+                    <h4>The Dandy chair</h4>
+                    <p>£250</p>
+                </div>
+            </div>
+
+            
+            
+        </div>
+
+        <div class="center-btn">
+            <a href="" class="main-a">View collection</a>
+        </div>
+    
+    </div>
+</main>
+{% endblock %}

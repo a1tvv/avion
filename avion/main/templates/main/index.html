@@ -1,156 +1,35 @@
+{% extends "base.html" %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            
-    <link rel="stylesheet" href="static/css/style.css">
 
 {% block title %}<title>Главная страница</title>{% endblock %}
 
-</head>
-<body>
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock %}
 
-
-<header>
-    <div class="container">
-
-        <div class="header-top">
-            <div class="search-block">
-                <img src="static/img/Search.png" alt="Search">
-            </div>
-
-            <h1 class="logo">Avion</h1>
-
-            <div class="cart-avatar-block">
-                <img src="static/img/Shopping.png" alt="Cart">
-                <img src="static/img/User.png" alt="User">
-            </div>
-        </div>
-
-        <hr> <nav class="header-nav">
-            <a href="{% url "index" %}">Main</a>
-            <a href="{% url "about" %}">About</a>
-            <a href="{% url "shopping" %}">Shopping</a>
-        </nav>
-    </div>
-
-</header>
-
-
-
-{% comment %} Main {% endcomment %}
-{% block main%}
-
+<!-- MAIN -->
+{% block main %}
 <main>
-
     <div class="container">
-
         <div class="main-background">
-
             <div class="main-left">
-                <h1 class='main-title'>The furniture brand for the future, 
-                with timeless designs</h1>
-
-                <a href="" class='main-btn' >View collections</a>
-
-                <p class='main-desc'>A new era in eco friendly furniture with Avelon, 
-                the French luxury retail brand
-                with nice fonts, tasteful colors and a beautiful 
-                way to display things digitally 
-                using modern web technologies.</p>
+                <h1 class='main-title'>The furniture brand for the future, with timeless designs</h1>
+                <a href="" class='main-btn'>View collections</a>
+                <p class='main-desc'>
+                    A new era in eco friendly furniture with Avelon, 
+                    the French luxury retail brand with nice fonts, 
+                    tasteful colors and a beautiful way to display things digitally 
+                    using modern web technologies.
+                </p>
             </div>
 
             <div class="main-right">
-                <img src="static/img/main-table.png" alt="">
+                <img src="{% static 'img/main-table.png' %}" alt="">
             </div>
-
         </div>
-
     </div>
-
 </main>
-
-{% endblock%}
-
-
-{% comment %} About {% endcomment %}
-
-{% block about%}
-
-<section class="about">
-
-    <div class="container">
-
-    </div>
-
-</section>
-
 {% endblock %}
-
-{% comment %} Footer {% endcomment %}
-
-{% block footer %}
-
-<footer>
-
-    <div class="container">
-
-        <div class="footer-left">
-            <div class="footer-first">
-                <a href="">Menu</a>
-                <a href="">New arrivals </a>
-                <a href="">Best sellers </a>
-                <a href="">Recently viewed </a>
-                <a href="">Popular this week </a>
-                <a href="">All products </a>
-            </div>
-
-            <div class="footer-second">
-                <a href="">Categories </a>
-                <a href="">Crockery </a>
-                <a href="">Furniture </a>
-                <a href="">Homeware </a>
-                <a href="">Plant pots </a>
-                <a href="">Chairs </a>
-                <a href="">Crockery </a>
-            </div>
-
-            <div class="footer-third">
-                <a href="">Our company </a>
-                <a href="">About us </a>
-                <a href="">Vacancies </a>
-                <a href="">Contact us </a>
-                <a href="">Privacy </a>
-                <a href="">Returns policy </a>
-            </div>
-
-        </div>
-
-
-        <div class="footer-right">
-            
-            <h2 class="footer-title">Join our mailing list</h2>
-        
-            <form class="footer-form">
-                <input 
-                    type="email" 
-                    class="footer-input" 
-                    placeholder="your@email.com" 
-                    required
-                >
-                <button type="submit" class="footer-btn">Sign up</button>
-            </form>
-
-        </div>
-
-        
-    </div>
-
-</footer>
-
-{% endblock footer %}
 
 
 </body>

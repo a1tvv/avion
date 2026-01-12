@@ -1,44 +1,55 @@
-{% block title %}
-<title>About Us</title>
-{% endblock title %}
+{% extends "base.html" %}
+{% load static %}
 
-<link rel="stylesheet" href="static/css/about.css">
+{% block title %}<title>Про нас</title>{% endblock %}
 
-{% block header %}
-
-<header>
-
-    <div class="about-list">
-
-        <img src="static/img/Delivery.png" alt="">
-        <h1>Free delivery on all orders 
-        over £50 with code easter checkout</h1>
-
-    </div>
-
-    <div class="container">
-
-        <div class="about-nav">
-
-            <h1>Avion</h1>
-
-        <hr> <nav class="header-nav">
-            <a href="{% url "index"%}">Main</a>
-            <a href="{% url "about" %}">About</a>
-            <a href="{% url "shopping" %}">Shopping</a>
-        </nav>
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
 
 
-            <div class="about-img">
-                <img src="static/img/Search.png" alt="">
-                <img src="static/img/Shopping.png" alt="">
-                <img src="static/img/User.png" alt="">
-            </div>
+{% block main %}
+
+<main class='about'>
+
+    <div class="about-desc">
+
+        <h1>
+            A brand built on the love of craftmanship,<br>
+            quality and outstanding customer service
+        </h1>
 
     </div>
 
-    </div>
-    
-</header>
+    <div class="about-content">
 
-{% endblock header %}
+        <div class="about-left">
+            <p class='about-1'>
+                From a studio in London to a global brand with
+                over 400 outlets
+            </p>
+
+            <p class='about-2'>
+                When we started Avion, the idea was simple. 
+                Make high quality furniture affordable and available for the mass market. <br> <br>
+                Handmade, and lovingly crafted furniture and homeware 
+                is what we live, breathe and design so our Chelsea boutique become the hotbed for the London interior design community.
+            </p>
+
+            <a href="" class='about-btn'>Get in touch</a>
+
+        </div>
+
+
+        <div class="about-left">
+            <img src="static/img/main-about.png" alt="">
+        </div>
+        
+
+
+
+</main>
+
+
+{% endblock main %}
+
